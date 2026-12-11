@@ -3,9 +3,9 @@
   "status": "ok",
   "source_name": "Journal officiel — DILA JORFSIMPLE",
   "source_url": "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/",
-  "generated_at": "2026-12-09T22:36:19+00:00",
-  "last_success": "2026-12-09T22:36:19+00:00",
-  "latest_archive_date": "2026-12-09",
+  "generated_at": "2026-12-11T00:23:57+00:00",
+  "last_success": "2026-12-11T00:23:57+00:00",
+  "latest_archive_date": "2026-12-11",
   "processed_archives": [
     "JORFSIMPLE_20261108-210452.tar.gz",
     "JORFSIMPLE_20261109-212854.tar.gz",
@@ -64,9 +64,1051 @@
     "JORFSIMPLE_20261207-212957.tar.gz",
     "JORFSIMPLE_20261208-002515.tar.gz",
     "JORFSIMPLE_20261208-215442.tar.gz",
-    "JORFSIMPLE_20261209-215857.tar.gz"
+    "JORFSIMPLE_20261209-215857.tar.gz",
+    "JORFSIMPLE_20261210-221953.tar.gz",
+    "JORFSIMPLE_20261211-002441.tar.gz"
   ],
   "items": [
+    {
+      "id": "JORFTEXT000055234080",
+      "title": "Avis modifiant l'avis relatif à l'organisation au titre de l'année 2027 d'un concours professionnel pour l'accès au grade de contrôleur des finances publiques de 1re classe",
+      "date": "2026-12-11",
+      "nature": "AVIS",
+      "nor": "CPPE2633295V",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234080",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055234070",
+      "title": "Avis de vacance d'un emploi de directeur régional adjoint de l'environnement, de l'aménagement et du logement (région Nouvelle-Aquitaine)",
+      "date": "2026-12-11",
+      "nature": "AVIS",
+      "nor": "TECK2632719V",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234070",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055234039",
+      "title": "Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale des territoires de l'Aube)",
+      "date": "2026-12-11",
+      "nature": "AVIS",
+      "nor": "INTP2633340V",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234039",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055234008",
+      "title": "Avis de vacance d'un emploi de directeur départemental interministériel (direction départementale de l'emploi, du travail et des solidarités de la Somme)",
+      "date": "2026-12-11",
+      "nature": "AVIS",
+      "nor": "INTP2633339V",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055234008",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233682",
+      "title": "Arrêté du 26 novembre 2026 portant nomination des candidats admis au concours de recrutement sur épreuves organisé en 2026 dans le corps des directeurs des soins relevant du statut des militaires infirmiers et techniciens des hôpitaux des armées",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "ARMK2633215A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233682",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233654",
+      "title": "Décision du 8 décembre 2026 autorisant au titre de l'année 2027 l'ouverture du concours interne pour le recrutement des techniciens supérieurs de la météorologie de première classe",
+      "date": "2026-12-11",
+      "nature": "DECISION",
+      "nor": "TRAD2632001S",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233654",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233634",
+      "title": "Décision du 8 décembre 2026 autorisant au titre de l'année 2027 l'ouverture du concours externe pour le recrutement des techniciens supérieurs de la météorologie de première classe",
+      "date": "2026-12-11",
+      "nature": "DECISION",
+      "nor": "TRAD2631976S",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233634",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233627",
+      "title": "Arrêté du 2 novembre 2026 fixant le nombre d'emplois offerts au concours national d'agrégation 2026-2027 pour le recrutement de professeurs des universités dans la discipline droit public",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "ESRH2623796A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233627",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233550",
+      "title": "Arrêté du 7 décembre 2026 portant agrément et renouvellement d'agrément national d'associations et unions d'associations représentant les usagers dans les instances hospitalières ou de santé publique",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "SFHZ2633018A",
+      "domains": [
+        "Usagers & procédures"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233550",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233510",
+      "title": "Décret n° 2026-1157 du 9 décembre 2026 relatif à la création du répertoire départemental unique et portant modification de la composition du comité régional de l'installation et de la transmission en agriculture",
+      "date": "2026-12-11",
+      "nature": "DECRET",
+      "nor": "AGRT2629719D",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233510",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233426",
+      "title": "Arrêté du 27 novembre 2026 fixant le nombre de postes offerts aux concours externe et premier concours interne à affectation locale organisés au titre de la 1re session de l'année 2027 pour le recrutement de surveillants de l'administration pénitentiaire",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "JUSK2621429A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233426",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233413",
+      "title": "Arrêté du 27 novembre 2026 fixant le nombre de postes offerts aux concours externe et premier concours interne à affectation nationale organisés au titre de la 1re session de l'année 2027 pour le recrutement de surveillants de l'administration pénitentiaire",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "JUSK2621428A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233413",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233396",
+      "title": "Arrêté du 27 novembre 2026 acceptant la renonciation totale des sociétés « Compagnie européenne de transports de l'Atlantique » (CETRA), « Sablières de l'Atlantique », « Les Sabliers réunis de la Loire » (SARELO) et « Dragages, Transport et Travaux Maritimes » (DTM) à la concession de sables siliceux marins, dite « concession du Grand Charpentier » - département de la Loire-Atlantique",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "TECR2632932A",
+      "domains": [
+        "Commande publique"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233396",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055233379",
+      "title": "Arrêté du 9 décembre 2026 modifiant l'arrêté du 4 septembre 2026 fixant le nombre et la répartition des postes ouverts en 2026 au concours sur titres pour l'attribution du niveau de qualification de praticien confirmé en qualifications hospitalières aux médecins des armées servant en vertu d'un contrat",
+      "date": "2026-12-11",
+      "nature": "ARRETE",
+      "nor": "ARMK2633284A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233379",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-11"
+    },
+    {
+      "id": "JORFTEXT000055224317",
+      "title": "Avis autorisant au titre de l'année 2027 l'ouverture de concours externe et interne pour le recrutement de techniciens de laboratoire de classe normale relevant des ministres chargés de l'économie et du budget, dans la spécialité « chimie-physique »",
+      "date": "2026-12-10",
+      "nature": "AVIS",
+      "nor": "CPPD2631581V",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224317",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055224309",
+      "title": "Avis autorisant au titre de l'année 2027 l'ouverture de concours externe et interne pour le recrutement d'adjoints techniques principaux de laboratoire de 2e classe relevant des ministres chargés de l'économie et du budget",
+      "date": "2026-12-10",
+      "nature": "AVIS",
+      "nor": "CPPD2631576V",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055224309",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055223222",
+      "title": "Décret du 9 décembre 2026 portant cessation de fonctions du secrétaire général de la préfecture des Hautes-Alpes, sous-préfet de Gap - M. ROCHAS (Benoît)",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "INTP2630286D",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223222",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055223214",
+      "title": "Décret du 9 décembre 2026 portant nomination de la secrétaire générale de la préfecture de la Charente-Maritime, sous-préfète de La Rochelle (groupe III) - Mme FOURCHEROT (Catherine)",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "INTP2630153D",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223214",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055223119",
+      "title": "Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constructions nécessaires au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "VLOL2623809D",
+      "domains": [
+        "Urbanisme & patrimoine"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223119",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055223048",
+      "title": "Arrêté du 4 décembre 2026 autorisant au titre de l'année 2027 l'ouverture de concours externe et interne pour le recrutement de techniciens de laboratoire de classe normale relevant des ministres chargés de l'économie et du budget dans la spécialité « chimie-physique »",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "CPPD2631577A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223048",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055223024",
+      "title": "Arrêté du 4 décembre 2026 autorisant au titre de l'année 2027 l'ouverture de concours externe et interne pour le recrutement d'adjoints techniques principaux de laboratoire de 2e classe relevant des ministres chargés de l'économie et du budget",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "CPPD2631571A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223024",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222867",
+      "title": "Arrêté du 7 décembre 2026 autorisant au titre de l'année 2027 l'ouverture des concours externe et interne pour le recrutement d'ingénieurs d'études sanitaires",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "SFHR2631849A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222867",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222815",
+      "title": "Arrêté du 27 novembre 2026 autorisant au titre de l'année 2027 l'ouverture des concours externe et interne de recrutement pour l'accès au corps des techniciens sanitaires et de sécurité sanitaire dans le grade de technicien principal dans le domaine « prévention santé-environnement »",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "SFHR2631617A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222815",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222795",
+      "title": "Arrêté du 27 novembre 2026 autorisant au titre de l'année 2027 l'ouverture des concours externe et interne pour le recrutement de pharmaciens inspecteurs de santé publique",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "SFHR2631608A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222795",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222676",
+      "title": "Arrêté du 23 novembre 2026 relatif aux taux de promotion dans certains corps de fonctionnaires relevant du ministère de l'éducation nationale",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "MENH2630137A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222676",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222579",
+      "title": "Arrêté du 3 décembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours interne pour le recrutement des élèves ingénieurs de l'agriculture et de l'environnement",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS2632536A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222579",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222466",
+      "title": "Arrêté du 4 décembre 2026 fixant le nombre de postes offerts aux concours externe et interne pour le recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2632847A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222466",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222458",
+      "title": "Arrêté du 4 décembre 2026 fixant le nombre de places offertes au recrutement d'élèves inscrits au tableau de classement de sortie de l'Ecole polytechnique dans le grade d'ingénieur de la statistique, de l'économie et de la donnée stagiaire au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2632846A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222458",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222451",
+      "title": "Arrêté du 4 décembre 2026 fixant le nombre de postes offerts au concours externe réservé aux titulaires d'un diplôme de doctorat pour le recrutement des ingénieurs de la statistique, de l'économie et de la donnée au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2632845A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222451",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222442",
+      "title": "Arrêté du 4 décembre 2026 fixant le nombre de postes offerts aux concours externe et interne pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2632843A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222442",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222434",
+      "title": "Arrêté du 4 décembre 2026 fixant le nombre de postes offerts au concours réservé aux élèves des écoles normales supérieures (ENS) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2632842A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222434",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055222171",
+      "title": "Arrêté du 7 décembre 2026 modifiant l'arrêté du 30 décembre 2005 portant déconcentration en matière de gestion des fonctionnaires actifs des services de la police nationale",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "INTC2625708A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222171",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055175177",
+      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours interne pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2620240A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175177",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055160128",
+      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture des concours externe et externe spécial (Talents) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2628431A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160128",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055137316",
+      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours externe réservé aux élèves des écoles normales supérieures (ENS) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2631083A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137316",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055137290",
+      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours externe pour le recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2630907A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137290",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000055137274",
+      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours interne pour le recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2628038A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137274",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000054305743",
+      "title": "Arrêté du 18 juin 2026 fixant la nature, le programme des épreuves et les règles générales d'organisation du concours externe réservé aux titulaires d'un diplôme de doctorat pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2613854A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054305743",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000052457190",
+      "title": "Décret n° 2025-1019 du 29 octobre 2025 relatif aux attributions du ministre de l'aménagement du territoire et de la décentralisation",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "ATDX2529234D",
+      "domains": [
+        "Urbanisme & patrimoine"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052457190",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000052211941",
+      "title": "Arrêté du 8 septembre 2025 relatif aux modalités de déclaration des adhésions aux protocoles nationaux et locaux de coopération auprès des agences régionales de santé",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "TSSH2504931A",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052211941",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000049950683",
+      "title": "Arrêté du 8 juillet 2024 fixant les conditions et les modalités de recours à la visioconférence pour l'organisation des voies d'accès à la fonction publique",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "TFPF2418580A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049950683",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000049895142",
+      "title": "Décret n° 2024-759 du 7 juillet 2024 fixant les conditions de recours à la visioconférence pour l'organisation des voies d'accès à la fonction publique",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "TFPF2412206D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049895142",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000046591398",
+      "title": "Arrêté du 23 novembre 2022 relatif à la répartition par niveaux des emplois relevant du décret n° 2022-1453 du 23 novembre 2022 relatif aux conditions de classement, d'avancement et de rémunération applicables à certains emplois supérieurs de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "PRMG2229284A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591398",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000046591363",
+      "title": "Arrêté du 23 novembre 2022 pris pour l'application à certains emplois supérieurs de la fonction publique de l'Etat des dispositions du décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "PRMX2233010A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591363",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000046591161",
+      "title": "Décret n° 2022-1453 du 23 novembre 2022 relatif aux conditions de classement, d'avancement et de rémunération applicables à certains emplois supérieurs de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "PRMG2229059D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591161",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000046550007",
+      "title": "Arrêté du 3 novembre 2022 fixant la nature des épreuves et les règles générales d'organisation du concours réservé aux élèves des écoles normales supérieures pour le recrutement d'administrateurs de l'Institut national de la statistique et des études économiques",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOO2226683A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046550007",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000043877119",
+      "title": "Décret n° 2021-1002 du 30 juillet 2021 relatif aux critères objectifs de définition des catégories de salariés bénéficiaires d'une couverture de protection sociale complémentaire collective",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "SSAS2115429D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043877119",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000043523039",
+      "title": "Décret n° 2021-631 du 21 mai 2021 relatif à la suppression de l'exigence de présentation par les entreprises d'un extrait d'immatriculation au registre du commerce et des sociétés ou au répertoire des métiers dans leurs démarches administratives",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "ECOI2033263D",
+      "domains": [
+        "Usagers & procédures"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043523039",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000043046877",
+      "title": "Arrêté du 8 janvier 2021 portant extension d'un avenant à l'accord départemental du 25 septembre 2009 modifié sur la prévoyance complémentaire des salariés non cadres des exploitations de production agricole du Calvados",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS2100501A",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043046877",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000041798514",
+      "title": "Arrêté du 6 avril 2020 portant extension d'un avenant à l'accord départemental de prévoyance des salariés non cadres des exploitations et entreprises agricoles de l'horticulture, des pépinières, de l'arboriculture, de la production de fruits et de champignons du Calvados",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS2009392A",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041798514",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000041697219",
+      "title": "Arrêté du 27 février 2020 fixant les modalités de recrutement des emplois de direction au ministère de la culture",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "MICB2003994A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041697219",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000041547962",
+      "title": "Arrêté du 6 février 2020 fixant les modalités de recrutement des emplois de direction au ministère de l'agriculture et de l'alimentation",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS1937037A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041547962",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000039654288",
+      "title": "Décret n° 2019-1414 du 19 décembre 2019 relatif à la procédure de recrutement pour pourvoir les emplois permanents de la fonction publique ouverts aux agents contractuels",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "CPAF1929373D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039654288",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000037789919",
+      "title": "Arrêté du 6 décembre 2018 fixant les conditions d'organisation des concours et concours professionnels pour le recrutement des personnels des laboratoires relevant des ministres chargés de l'économie et du budget",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "CPAD1832678A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037789919",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000035526544",
+      "title": "Arrêté du 29 août 2017 portant extension d'un avenant à l'accord départemental de prévoyance des salariés non cadres des exploitations et entreprises agricoles de l'horticulture, des pépinières, de l'arboriculture, de la production de fruits et de champignons du Calvados",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS1724800A",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035526544",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000035468790",
+      "title": "Arrêté du 25 août 2017 fixant le programme et les règles d'organisation du concours interne de recrutement des élèves ingénieurs de l'agriculture et de l'environnement",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AGRS1719431A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035468790",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000032520064",
+      "title": "Décret n° 2016-581 du 11 mai 2016 modifiant divers décrets relatifs à l'organisation des carrières des fonctionnaires de catégorie B de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "RDFF1604179D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032520064",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000032519983",
+      "title": "Décret n° 2016-580 du 11 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "RDFF1604175D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032519983",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000030642092",
+      "title": "Arrêté du 13 mai 2015 fixant l'organisation générale, la nature et le programme des épreuves des concours de recrutement des administrateurs stagiaires de l'Institut national de la statistique et des études économiques",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "FCPO1509263A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030642092",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000028965911",
+      "title": "Décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "RDFF1328976D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028965911",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000028933674",
+      "title": "Arrêté du 17 avril 2014 fixant la nature des épreuves et les modalités d'organisation des concours de recrutement pour l'accès au corps des techniciens sanitaires et de sécurité sanitaire",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "AFSR1409394A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028933674",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000025752877",
+      "title": "Arrêté du 16 avril 2012 fixant la nature et le programme des épreuves des concours pour le recrutement d'adjoints techniques principaux de laboratoire de 2e classe relevant des ministres chargés de l'économie et du budget",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "EFIC1209915A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025752877",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000025752849",
+      "title": "Arrêté du 16 avril 2012 fixant la nature et le programme des épreuves des concours pour le recrutement de techniciens de laboratoire relevant des ministres chargés de l'économie et du budget",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "EFIC1209914A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025752849",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000023182427",
+      "title": "Arrêté du 2 décembre 2010 fixant la nature et le programme des épreuves des concours de recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "EFIS1028132A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023182427",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000022006980",
+      "title": "Décret n° 2010-302 du 19 mars 2010 fixant les dispositions statutaires communes applicables aux corps des secrétaires administratifs des administrations de l'Etat et à certains corps analogues relevant du décret n° 2009-1388 du 11 novembre 2009 portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "BCFF0931776D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022006980",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000021262538",
+      "title": "Décret n° 2009-1388 du 11 novembre 2009 portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "BCFF0918003D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262538",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000019355395",
+      "title": "Décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "BCFF0818552D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000019355395",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000863906",
+      "title": "Décret n° 78-399 du 20 mars 1978 relatif, pour les départements d'outre-mer, à la prise en charge des frais de voyage de congés bonifiés accordés aux magistrats et fonctionnaires civils de l’État.",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000863906",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000824551",
+      "title": "Arrêté du 26 mars 2007 fixant l'organisation et le programme des concours de recrutement des ingénieurs d'études sanitaires",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "SANG0720977A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000824551",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000699956",
+      "title": "Décret n° 86-83 du 17 janvier 1986 relatif aux dispositions générales applicables aux agents non titulaires de l’État pris pour l'application de l'article 7 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000699956",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000592541",
+      "title": "Arrêté du 10 octobre 2001 fixant l'organisation et le programme des concours de recrutement des pharmaciens inspecteurs de santé publique",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "MESG0123437A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000592541",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000559205",
+      "title": "Arrêté du 31 mai 1996 fixant les modalités d'organisation du concours réservé aux élèves des écoles normales supérieures pour le recrutement d'administrateurs de l'Institut national de la statistique et des études économiques",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOP9600203A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000559205",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000546862",
+      "title": "Arrêté du 5 avril 1994 fixant la liste des diplômes exigés des candidats au concours externe d'ingénieurs d'études sanitaires",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "SPSG9400954A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000546862",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000502401",
+      "title": "Décret n° 85-986 du 16 septembre 1985 relatif au régime particulier de certaines positions des fonctionnaires de l’État et à certaines modalités de cessation définitive de fonctions",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000502401",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000493672",
+      "title": "Décret n° 64-1087 du 27 octobre 1964 portant codification des règlements d'administration publique (RAP) et décrets en conseil d'État concernant l'élection des députés, des conseillers généraux, des conseillers municipaux et des sénateurs de la métropole et des départements d'outre-mer",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "",
+      "domains": [
+        "Institutions & actes locaux"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000493672",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000383311",
+      "title": "Arrêté du 12 mai 1997 fixant les conditions d'organisation des concours de recrutement de l'Institut national de la statistique et des études économiques et des concours d'admission d'élèves titulaires à l'Ecole nationale de la statistique et de l'analyse de l'information et à l'Ecole nationale de la statistique et de l'administration économique",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "ECOP9700122A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000383311",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000320891",
+      "title": "Loi n°84-834 du 13 septembre 1984 RELATIVE A LA LIMITE D'AGE DANS LA FONCTION PUBLIQUE ET LE SECTEUR PUBLIC",
+      "date": "2026-12-10",
+      "nature": "LOI",
+      "nor": "",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000320891",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000268017",
+      "title": "Arrêté du 30 décembre 2005 portant déconcentration en matière de gestion des fonctionnaires actifs des services de la police nationale",
+      "date": "2026-12-10",
+      "nature": "ARRETE",
+      "nor": "INTC0500859A",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000268017",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000262918",
+      "title": "Ordonnance n° 2005-901 du 2 août 2005 relative aux conditions d'âge dans la fonction publique et instituant un nouveau parcours d'accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière et de la fonction publique de l'Etat",
+      "date": "2026-12-10",
+      "nature": "ORDONNANCE",
+      "nor": "FPPX0500189R",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000262918",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
+    {
+      "id": "JORFTEXT000000168467",
+      "title": "Décret n° 95-654 du 9 mai 1995 fixant les dispositions communes applicables aux fonctionnaires actifs des services de la police nationale",
+      "date": "2026-12-10",
+      "nature": "DECRET",
+      "nor": "INTX9500790D",
+      "domains": [
+        "Statut & carrière"
+      ],
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000168467",
+      "source": "DILA — JORFSIMPLE",
+      "archive_date": "2026-12-10"
+    },
     {
       "id": "JORFTEXT000055208669",
       "title": "Avis relatif à l'organisation au titre de l'année 2027 d'un concours professionnel pour l'accès au grade de contrôleur des finances publiques de 1re classe",
@@ -434,19 +1476,6 @@
       "archive_date": "2026-12-09"
     },
     {
-      "id": "JORFTEXT000049950683",
-      "title": "Arrêté du 8 juillet 2024 fixant les conditions et les modalités de recours à la visioconférence pour l'organisation des voies d'accès à la fonction publique",
-      "date": "2026-12-09",
-      "nature": "ARRETE",
-      "nor": "TFPF2418580A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049950683",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
       "id": "JORFTEXT000049892756",
       "title": "Arrêté du 2 juillet 2024 fixant les règles d'organisation générale, la nature, les programmes des épreuves des concours de recrutement dans le corps des ingénieurs des services culturels et du patrimoine ainsi que la composition des jurys",
       "date": "2026-12-09",
@@ -486,32 +1515,6 @@
       "archive_date": "2026-12-09"
     },
     {
-      "id": "JORFTEXT000046591398",
-      "title": "Arrêté du 23 novembre 2022 relatif à la répartition par niveaux des emplois relevant du décret n° 2022-1453 du 23 novembre 2022 relatif aux conditions de classement, d'avancement et de rémunération applicables à certains emplois supérieurs de la fonction publique de l'Etat",
-      "date": "2026-12-09",
-      "nature": "ARRETE",
-      "nor": "PRMG2229284A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591398",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000046591363",
-      "title": "Arrêté du 23 novembre 2022 pris pour l'application à certains emplois supérieurs de la fonction publique de l'Etat des dispositions du décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat",
-      "date": "2026-12-09",
-      "nature": "ARRETE",
-      "nor": "PRMX2233010A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591363",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
       "id": "JORFTEXT000046591343",
       "title": "Arrêté du 23 novembre 2022 pris pour l'application au corps des administrateurs de l'Etat des dispositions du décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat",
       "date": "2026-12-09",
@@ -534,19 +1537,6 @@
         "Statut & carrière"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591325",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000046591161",
-      "title": "Décret n° 2022-1453 du 23 novembre 2022 relatif aux conditions de classement, d'avancement et de rémunération applicables à certains emplois supérieurs de la fonction publique de l'Etat",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "PRMG2229059D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046591161",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-09"
     },
@@ -707,19 +1697,6 @@
       "archive_date": "2026-12-09"
     },
     {
-      "id": "JORFTEXT000043877119",
-      "title": "Décret n° 2021-1002 du 30 juillet 2021 relatif aux critères objectifs de définition des catégories de salariés bénéficiaires d'une couverture de protection sociale complémentaire collective",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "SSAS2115429D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043877119",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
       "id": "JORFTEXT000042636412",
       "title": "Décret n° 2020-1545 du 9 décembre 2020 relatif à l'organisation et aux missions des directions régionales de l'économie, de l'emploi, du travail et des solidarités, des directions départementales de l'emploi, du travail et des solidarités et des directions départementales de l'emploi, du travail, des solidarités et de la protection des populations",
       "date": "2026-12-09",
@@ -729,19 +1706,6 @@
         "Institutions & actes locaux"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042636412",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000041697219",
-      "title": "Arrêté du 27 février 2020 fixant les modalités de recrutement des emplois de direction au ministère de la culture",
-      "date": "2026-12-09",
-      "nature": "ARRETE",
-      "nor": "MICB2003994A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041697219",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-09"
     },
@@ -928,19 +1892,6 @@
       "archive_date": "2026-12-09"
     },
     {
-      "id": "JORFTEXT000028965911",
-      "title": "Décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "RDFF1328976D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028965911",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
       "id": "JORFTEXT000027386569",
       "title": "Arrêté du 3 mai 2013 fixant les conditions de délivrance, de maintien, de modification, de suspension ou de retrait des certificats de type, des certificats de navigabilité et des autorisations de vols des aéronefs militaires et des aéronefs appartenant à l'Etat et utilisés par les services de douanes, de sécurité publique et de sécurité civile",
       "date": "2026-12-09",
@@ -1123,32 +2074,6 @@
       "archive_date": "2026-12-09"
     },
     {
-      "id": "JORFTEXT000021262538",
-      "title": "Décret n° 2009-1388 du 11 novembre 2009 portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "BCFF0918003D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021262538",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000019355395",
-      "title": "Décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "BCFF0818552D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000019355395",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
       "id": "JORFTEXT000018663787",
       "title": "Décret n° 2008-366 du 17 avril 2008 instituant une prime de restructuration de service et une allocation d'aide à la mobilité du conjoint",
       "date": "2026-12-09",
@@ -1158,19 +2083,6 @@
         "Statut & carrière"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000018663787",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000000699956",
-      "title": "Décret n° 86-83 du 17 janvier 1986 relatif aux dispositions générales applicables aux agents non titulaires de l’État pris pour l'application de l'article 7 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000699956",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-09"
     },
@@ -1197,19 +2109,6 @@
         "Institutions & actes locaux"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000618072",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-09"
-    },
-    {
-      "id": "JORFTEXT000000502401",
-      "title": "Décret n° 85-986 du 16 septembre 1985 relatif au régime particulier de certaines positions des fonctionnaires de l’État et à certaines modalités de cessation définitive de fonctions",
-      "date": "2026-12-09",
-      "nature": "DECRET",
-      "nor": "",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000502401",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-09"
     },
@@ -1410,19 +2309,6 @@
       "archive_date": "2026-12-08"
     },
     {
-      "id": "JORFTEXT000052457190",
-      "title": "Décret n° 2025-1019 du 29 octobre 2025 relatif aux attributions du ministre de l'aménagement du territoire et de la décentralisation",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "ATDX2529234D",
-      "domains": [
-        "Urbanisme & patrimoine"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052457190",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
       "id": "JORFTEXT000052456796",
       "title": "Décret n° 2025-1004 du 29 octobre 2025 relatif aux attributions du ministre de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature",
       "date": "2026-12-08",
@@ -1445,19 +2331,6 @@
         "Environnement & développement durable"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050960172",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
-      "id": "JORFTEXT000049895142",
-      "title": "Décret n° 2024-759 du 7 juillet 2024 fixant les conditions de recours à la visioconférence pour l'organisation des voies d'accès à la fonction publique",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "TFPF2412206D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049895142",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-08"
     },
@@ -1685,32 +2558,6 @@
       "archive_date": "2026-12-08"
     },
     {
-      "id": "JORFTEXT000032520064",
-      "title": "Décret n° 2016-581 du 11 mai 2016 modifiant divers décrets relatifs à l'organisation des carrières des fonctionnaires de catégorie B de la fonction publique de l'Etat",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "RDFF1604179D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032520064",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
-      "id": "JORFTEXT000032519983",
-      "title": "Décret n° 2016-580 du 11 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique de l'Etat",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "RDFF1604175D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032519983",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
       "id": "JORFTEXT000028905773",
       "title": "Arrêté du 24 avril 2014 portant extension d'un avenant à l'accord collectif départemental sur un régime de prévoyance pour les salariés non cadres des exploitations agricoles et les entreprises de travaux agricoles et ruraux de la Creuse",
       "date": "2026-12-08",
@@ -1785,19 +2632,6 @@
         "Institutions & actes locaux"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022839563",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
-      "id": "JORFTEXT000022006980",
-      "title": "Décret n° 2010-302 du 19 mars 2010 fixant les dispositions statutaires communes applicables aux corps des secrétaires administratifs des administrations de l'Etat et à certains corps analogues relevant du décret n° 2009-1388 du 11 novembre 2009 portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique de l'Etat",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "BCFF0931776D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022006980",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-08"
     },
@@ -1889,19 +2723,6 @@
         "Institutions & actes locaux"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000214056",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-08"
-    },
-    {
-      "id": "JORFTEXT000000168467",
-      "title": "Décret n° 95-654 du 9 mai 1995 fixant les dispositions communes applicables aux fonctionnaires actifs des services de la police nationale",
-      "date": "2026-12-08",
-      "nature": "DECRET",
-      "nor": "INTX9500790D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000168467",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-08"
     },
@@ -3273,19 +4094,6 @@
       "archive_date": "2026-12-02"
     },
     {
-      "id": "JORFTEXT000055175177",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours interne pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
-      "date": "2026-12-02",
-      "nature": "ARRETE",
-      "nor": "ECOO2620240A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175177",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-02"
-    },
-    {
       "id": "JORFTEXT000055175171",
       "title": "Arrêté du 30 novembre 2026 portant modification de l'arrêté du 27 octobre 2026 relatif aux conditions et modalités de mise en œuvre du vote électronique par internet pour l'élection des représentants du personnel au sein du ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, du ministère de l'aménagement du territoire et de la décentralisation, du ministère des transports et du ministère de la ville et du logement",
       "date": "2026-12-02",
@@ -3483,19 +4291,6 @@
       "archive_date": "2026-12-02"
     },
     {
-      "id": "JORFTEXT000030642092",
-      "title": "Arrêté du 13 mai 2015 fixant l'organisation générale, la nature et le programme des épreuves des concours de recrutement des administrateurs stagiaires de l'Institut national de la statistique et des études économiques",
-      "date": "2026-12-02",
-      "nature": "ARRETE",
-      "nor": "FCPO1509263A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030642092",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-02"
-    },
-    {
       "id": "JORFTEXT000018501179",
       "title": "Décret n° 2008-288 du 27 mars 2008 fixant les modalités d'organisation des concours pour le recrutement des conservateurs territoriaux du patrimoine",
       "date": "2026-12-02",
@@ -3518,19 +4313,6 @@
         "Statut & carrière"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000540678",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-12-02"
-    },
-    {
-      "id": "JORFTEXT000000383311",
-      "title": "Arrêté du 12 mai 1997 fixant les conditions d'organisation des concours de recrutement de l'Institut national de la statistique et des études économiques et des concours d'admission d'élèves titulaires à l'Ecole nationale de la statistique et de l'analyse de l'information et à l'Ecole nationale de la statistique et de l'administration économique",
-      "date": "2026-12-02",
-      "nature": "ARRETE",
-      "nor": "ECOP9700122A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000383311",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-12-02"
     },
@@ -3874,19 +4656,6 @@
       "archive_date": "2026-12-01"
     },
     {
-      "id": "JORFTEXT000055160128",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture des concours externe et externe spécial (Talents) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
-      "date": "2026-11-30",
-      "nature": "ARRETE",
-      "nor": "ECOO2628431A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160128",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-30"
-    },
-    {
       "id": "JORFTEXT000055159405",
       "title": "Arrêté du 19 novembre 2026 portant nomination (directions départementales interministérielles) (rectificatif)",
       "date": "2026-11-30",
@@ -4223,19 +4992,6 @@
         "Statut & carrière"
       ],
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160399",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-29"
-    },
-    {
-      "id": "JORFTEXT000041547962",
-      "title": "Arrêté du 6 février 2020 fixant les modalités de recrutement des emplois de direction au ministère de l'agriculture et de l'alimentation",
-      "date": "2026-11-29",
-      "nature": "ARRETE",
-      "nor": "AGRS1937037A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041547962",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-11-29"
     },
@@ -5177,762 +5933,6 @@
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930626",
       "source": "DILA — JORFSIMPLE",
       "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000054930615",
-      "title": "Arrêté du 23 septembre 2026 modifiant l'arrêté du 26 août 2013 fixant le règlement et le programme du recrutement par examen professionnel des ingénieurs du contrôle de la navigation aérienne",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "TRAA2622821A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930615",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000054930604",
-      "title": "Arrêté du 23 septembre 2026 modifiant l'arrêté du 26 août 2013 fixant le règlement et le programme du recrutement par sélection professionnelle des ingénieurs du contrôle de la navigation aérienne",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "TRAA2622820A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930604",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000052211359",
-      "title": "Arrêté du 8 septembre 2025 fixant les taux des aides versées au titre du fonds de soutien au développement des activités périscolaires en faveur des communes de Mayotte",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "MENE2525030A",
-      "domains": [
-        "Enfance & éducation"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052211359",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000052210950",
-      "title": "Décret n° 2025-927 du 8 septembre 2025 relatif au fonds de soutien au développement des activités périscolaires en faveur des communes de Mayotte",
-      "date": "2026-11-26",
-      "nature": "DECRET",
-      "nor": "MENE2525029D",
-      "domains": [
-        "Enfance & éducation"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052210950",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000046520449",
-      "title": "Arrêté du 25 octobre 2022 fixant l'organisation générale, la nature et le programme des épreuves des concours externe et interne pour l'accès au corps des ingénieurs du contrôle de la navigation aérienne",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "TREA2230614A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046520449",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000039378526",
-      "title": "Arrêté du 31 octobre 2019 fixant les règles d'organisation générale, la nature et le programme des épreuves des concours externe et interne pour l'accès au corps des techniciens supérieurs des études et de l'exploitation de l'aviation civile",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "TREA1929495A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039378526",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000039001883",
-      "title": "Arrêté du 30 août 2019 portant création d'une unité facultative de mobilité et de l'attestation MobilitéPro dans les diplômes du baccalauréat professionnel, du brevet professionnel et du brevet des métiers d'art",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "MENE1909771A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039001883",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000031646465",
-      "title": "Arrêté du 17 décembre 2015 fixant le classement des emplois de directeur régional des affaires culturelles et de directeur régional adjoint des affaires culturelles",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "MCCB1530423A",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031646465",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000027927056",
-      "title": "Arrêté du 26 août 2013 fixant le règlement et le programme du recrutement par examen professionnel des ingénieurs du contrôle de la navigation aérienne",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "DEVA1321225A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000027927056",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000027923985",
-      "title": "Arrêté du 26 août 2013 fixant le règlement et le programme du recrutement par sélection professionnelle des ingénieurs du contrôle de la navigation aérienne",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "DEVA1321228A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000027923985",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000025489865",
-      "title": "LOI n° 2012-347 du 12 mars 2012 relative à l'accès à l'emploi titulaire et à l'amélioration des conditions d'emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique",
-      "date": "2026-11-26",
-      "nature": "LOI",
-      "nor": "MFPF1116839L",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025489865",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000021725632",
-      "title": "Arrêté du 18 janvier 2010 portant extension d'un accord départemental sur la mise en place d'un régime d'assurance complémentaire frais de santé des salariés non cadres des exploitations agricoles de polyculture, d'élevage, de cultures spécialisées, d'élevages spécialisés, de viticulture, des coopératives d'utilisation de matériel agricole et des entreprises de travaux agricoles et forestiers de la Charente-Maritime",
-      "date": "2026-11-26",
-      "nature": "ARRETE",
-      "nor": "AGRS1001542A",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021725632",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000020954520",
-      "title": "LOI n° 2009-972 du 3 août 2009 relative à la mobilité et aux parcours professionnels dans la fonction publique (1)",
-      "date": "2026-11-26",
-      "nature": "LOI",
-      "nor": "BCFX0805620L",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000020954520",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000000650443",
-      "title": "Décret n° 2007-611 du 26 avril 2007 relatif à l'exercice d'activités privées par des fonctionnaires ou agents non titulaires ayant cessé temporairement ou définitivement leurs fonctions et à la commission de déontologie",
-      "date": "2026-11-26",
-      "nature": "DECRET",
-      "nor": "FPPX0700052D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000650443",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-26"
-    },
-    {
-      "id": "JORFTEXT000055138018",
-      "title": "Arrêté du 16 novembre 2026 fixant la composition de la Commission nationale de recensement et de dépouillement des votes pour l'élection des représentants des communes et des établissements publics de coopération intercommunale à fiscalité propre au Conseil supérieur de la fonction publique territoriale",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ATDB2630248A",
-      "domains": [
-        "Statut & carrière",
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055138018",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137932",
-      "title": "Arrêté du 24 novembre 2026 portant nomination de la présidente et des membres du jury chargé du recrutement de maîtres des requêtes en service extraordinaire et de conseillers référendaires en service extraordinaire par la voie « action publique » au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "PRME2631049A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137932",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137881",
-      "title": "Décision du 23 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un examen professionnel pour le recrutement d'ingénieurs stagiaires des travaux de la météorologie",
-      "date": "2026-11-25",
-      "nature": "DECISION",
-      "nor": "TRAD2631242S",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137881",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137821",
-      "title": "Arrêté du 20 novembre 2026 modifiant divers arrêtés fixant les modalités d'organisation et la composition des jurys des concours de recrutement ou d'avancement de grade des personnels des bibliothèques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH2627936A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137821",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137813",
-      "title": "Arrêté du 23 novembre 2026 portant ouverture de crédits de fonds de concours",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "CPPB2631330A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137813",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137775",
-      "title": "Décret n° 2026-1080 du 24 novembre 2026 portant mesures de simplification pour faciliter la participation de l'autorité judiciaire à la commission d'examen de la situation et du statut des enfants confiés et pour réduire la charge administrative liée à la rémunération d'un agent territorial résultant d'un congé maladie ordinaire",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "ATDK2630772D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137775",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137331",
-      "title": "Arrêté du 20 novembre 2026 portant déclaration d'utilité publique des travaux de création d'une ligne électrique aérienne à 400 kV entre les postes de Chaingy (45) et Dambron (28) et emportant mise en compatibilité du plan local d'urbanisme intercommunal de la communauté de communes Cœur de Beauce",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOR2629064A",
-      "domains": [
-        "Institutions & actes locaux",
-        "Urbanisme & patrimoine"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137316",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours externe réservé aux élèves des écoles normales supérieures (ENS) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2631083A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137316",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137302",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours externe réservé aux titulaires d'un diplôme de doctorat pour le recrutement des ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2631034A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137302",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137290",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours externe pour le recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2630907A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137290",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137274",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours interne pour le recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2628038A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137274",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137257",
-      "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture d'un concours professionnel pour l'accès au grade de contrôleur de première classe du corps des contrôleurs de l'Institut national de la statistique et des études économiques au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2620247A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137257",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137205",
-      "title": "Arrêté du 23 novembre 2026 fixant le nombre de places offertes aux concours externe et interne pour le recrutement des directeurs des services de greffe judiciaires au titre de l'année 2027",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "JUSB2631009A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137205",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055137079",
-      "title": "Arrêté du 20 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours sur titres pour le recrutement d'aides-soignants civils du ministère de la défense",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ARMK2630961A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137079",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000055029377",
-      "title": "Arrêté du 28 octobre 2026 autorisant l'ouverture au titre de l'année 2027 de la procédure de recrutement de maîtres des requêtes en service extraordinaire et de conseillers référendaires en service extraordinaire par la voie « action publique »",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "PRME2628390A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055029377",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000054457105",
-      "title": "Arrêté du 21 juillet 2026 autorisant au titre de l'année 2027 l'ouverture des concours externe et interne pour le recrutement des directeurs des services de greffe judiciaires",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "JUSB2619192A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054457105",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000054305743",
-      "title": "Arrêté du 18 juin 2026 fixant la nature, le programme des épreuves et les règles générales d'organisation du concours externe réservé aux titulaires d'un diplôme de doctorat pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2613854A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054305743",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000052143262",
-      "title": "Décret n° 2025-854 du 27 août 2025 relatif à la recherche et à l'exploitation de granulats marins dans les fonds marins du domaine public, de la zone économique exclusive et dans le sol et le sous-sol du plateau continental",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "TECL2502617D",
-      "domains": [
-        "Urbanisme & patrimoine"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052143262",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000051261514",
-      "title": "Décret n° 2025-198 du 27 février 2025 relatif à la rémunération maintenue en congé de maladie pour certains agents publics",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "APFF2502546D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051261514",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000051261462",
-      "title": "Décret n° 2025-197 du 27 février 2025 relatif aux règles de rémunération de certains agents publics placés en congé de maladie ordinaire ou en congé de maladie",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "APFF2502544D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051261462",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000047650644",
-      "title": "Décret n° 2023-448 du 7 juin 2023 relatif à l'avancement de grade dans les corps de fonctionnaires de catégorie B de la fonction publique de l'Etat et aux règles de classement de certains fonctionnaires de la catégorie C de la fonction publique de l'Etat",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "TFPF2309265D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047650644",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000046846006",
-      "title": "Décret n° 2022-1730 du 30 décembre 2022 relatif à l'expérimentation du comité départemental pour la protection de l'enfance",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "PRMA2237084D",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046846006",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000046690626",
-      "title": "Décret n° 2022-1519 du 6 décembre 2022 relatif aux modalités de recrutement des maîtres des requêtes en service extraordinaire et conseillers référendaires en service extraordinaire par la voie « action publique »",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "PRMX2230646D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046690626",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000046289732",
-      "title": "Arrêté du 5 septembre 2022 fixant les conditions d'organisation dans la spécialité « mathématiques » et dans les spécialités « économie » du concours externe de recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ECOO2219352A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046289732",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000044318718",
-      "title": "Décret n° 2021-1477 du 10 novembre 2021 modifiant le décret n° 2017-1119 du 29 juin 2017 relatif aux services privés de recrutement et de placement des gens de mer",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "MERT2104423D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044318718",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000044173060",
-      "title": "Arrêté du 6 octobre 2021 fixant les conditions d'achat de l'électricité produite par les installations implantées sur bâtiment, hangar ou ombrière utilisant l'énergie solaire photovoltaïque, d'une puissance crête installée inférieure ou égale à 500 kilowatts telles que visées au 3° de l'article D. 314-15 du code de l'énergie et situées en métropole continentale",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "TRER2122650A",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044173060",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000043590607",
-      "title": "Ordonnance n° 2021-702 du 2 juin 2021 portant réforme de l'encadrement supérieur de la fonction publique de l'Etat",
-      "date": "2026-11-25",
-      "nature": "ORDONNANCE",
-      "nor": "TFPF2112601R",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043590607",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000036732440",
-      "title": "Arrêté du 22 février 2018 fixant les modalités d'organisation du concours externe spécial de recrutement de bibliothécaires",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH1801398A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000036732440",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000034502851",
-      "title": "Arrêté du 17 mars 2017 fixant les modalités d'organisation du concours externe spécial de recrutement de conservateurs stagiaires, élèves de l'Ecole nationale supérieure des sciences de l'information et des bibliothèques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "MENH1705974A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000034502851",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000033140744",
-      "title": "LOI n° 2016-1087 du 8 août 2016 pour la reconquête de la biodiversité, de la nature et des paysages (rectificatif)",
-      "date": "2026-11-25",
-      "nature": "LOI",
-      "nor": "DEVL1400720Z",
-      "domains": [
-        "Environnement & développement durable"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033140744",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000032553580",
-      "title": "Arrêté du 29 avril 2016 fixant l'organisation générale, la nature et le programme des épreuves ainsi que la composition du jury des concours de recrutement des directeurs des services de greffe judiciaires",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "JUSB1611075A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032553580",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000029190469",
-      "title": "Arrêté du 1er juillet 2014 relatif à la composition du dossier d'intégration déposé auprès de la commission nationale de classement en application de l'article 8 du décret n° 2014-456 du 6 mai 2014 fixant les conditions d'intégration dans les cadres d'emplois de la fonction publique territoriale des ouvriers des parcs et ateliers des ponts et chaussées et des bases aériennes",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "DEVK1329906A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029190469",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000028907464",
-      "title": "Décret n° 2014-456 du 6 mai 2014 fixant les conditions d'intégration dans les cadres d'emplois de la fonction publique territoriale des ouvriers des parcs et ateliers des ponts et chaussées et des bases aériennes",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "DEVK1329895D",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028907464",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000026021265",
-      "title": "Arrêté du 4 juin 2012 fixant les conditions d'organisation et la composition du jury des concours de recrutement dans le grade de bibliothécaire assistant spécialisé de classe supérieure",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH1223569A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026021265",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000026021254",
-      "title": "Arrêté du 4 juin 2012 fixant les conditions d'organisation et la composition du jury des concours de recrutement dans le grade de bibliothécaire assistant spécialisé de classe normale",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH1223568A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026021254",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000024113954",
-      "title": "Arrêté du 6 mai 2011 fixant les règles d'organisation générale, la nature et le programme des épreuves du concours professionnel pour l'accès au grade de contrôleur de 1re classe du corps des contrôleurs de l'Institut national de la statistique et des études économiques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "EFIS1111628A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024113954",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000023182427",
-      "title": "Arrêté du 2 décembre 2010 fixant la nature et le programme des épreuves des concours de recrutement d'attachés statisticiens stagiaires de l'Institut national de la statistique et des études économiques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "EFIS1028132A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023182427",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000022081806",
-      "title": "Arrêté du 23 mars 2010 fixant les modalités d'organisation du recrutement par concours sur titres pour l'accès au grade d'aide-soignant civil de classe normale du corps des aides-soignants et des agents des services hospitaliers qualifiés civils du ministère de la défense",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "DEFH1005075A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022081806",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000820567",
-      "title": "Décret n° 2007-431 du 25 mars 2007 relatif à la partie réglementaire du code de commerce Les dispositions réglementaires du code de commerce font l'objet d'une publication spéciale annexée au Journal officiel de ce jour (voir à la fin du sommaire)",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "JUSX0600197D",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000820567",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000652771",
-      "title": "Arrêté du 5 octobre 2007 fixant les modalités d'organisation du concours externe et du concours interne de recrutement des conservateurs stagiaires, élèves de l'Ecole nationale supérieure des sciences de l'information et des bibliothèques",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH0759172A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000652771",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000493672",
-      "title": "Décret n° 64-1087 du 27 octobre 1964 portant codification des règlements d'administration publique (RAP) et décrets en conseil d'État concernant l'élection des députés, des conseillers généraux, des conseillers municipaux et des sénateurs de la métropole et des départements d'outre-mer",
-      "date": "2026-11-25",
-      "nature": "DECRET",
-      "nor": "",
-      "domains": [
-        "Institutions & actes locaux"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000493672",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000320891",
-      "title": "Loi n°84-834 du 13 septembre 1984 RELATIVE A LA LIMITE D'AGE DANS LA FONCTION PUBLIQUE ET LE SECTEUR PUBLIC",
-      "date": "2026-11-25",
-      "nature": "LOI",
-      "nor": "",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000320891",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000274444",
-      "title": "Arrêté du 23 juillet 2007 fixant les modalités d'organisation du concours externe et du concours interne de recrutement de magasiniers des bibliothèques principaux de 2e classe",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "ESRH0758222A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000274444",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
-    },
-    {
-      "id": "JORFTEXT000000161714",
-      "title": "Arrêté du 18 février 1992 fixant les modalités d'organisation du concours de recrutement des conservateurs stagiaires, élèves de l'Ecole nationale supérieure des sciences de l'information et des bibliothèques, réservé aux élèves et anciens élèves de l'Ecole nationale des chartes",
-      "date": "2026-11-25",
-      "nature": "ARRETE",
-      "nor": "MENN9200404A",
-      "domains": [
-        "Statut & carrière"
-      ],
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000161714",
-      "source": "DILA — JORFSIMPLE",
-      "archive_date": "2026-11-25"
     }
   ],
   "warnings": [],
