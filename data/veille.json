@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-16T02:18:36Z",
+  "last_run_at": "2026-12-16T17:13:05Z",
   "sources": [
     {
       "id": "daj-fiches",
@@ -47,8 +47,8 @@
       "source_ids": [
         "ccp"
       ],
-      "last_attempt_at": "2026-12-16T02:18:36Z",
-      "last_success_at": "2026-12-16T02:18:36Z",
+      "last_attempt_at": "2026-12-16T17:13:05Z",
+      "last_success_at": "2026-12-16T17:13:05Z",
       "baseline_at": "2026-11-06T10:48:15Z",
       "last_change_at": "2026-12-08T18:22:36Z",
       "digest": "627c75109ed5233923e6a8a1f7dcff58cc5082bbaddaa5e5b5d59647a56578aa",
@@ -90,11 +90,11 @@
       "source_ids": [
         "dgcl"
       ],
-      "last_attempt_at": "2026-12-16T02:18:36Z",
-      "last_success_at": "2026-12-16T02:18:36Z",
+      "last_attempt_at": "2026-12-16T17:13:05Z",
+      "last_success_at": "2026-12-16T17:13:05Z",
       "baseline_at": "2026-11-06T09:39:55Z",
-      "last_change_at": "2026-12-16T02:18:36Z",
-      "digest": "8b93ee4a9aaed015b7c78a6e12299b835b46c3394d5ef62b14b711b9eb473476",
+      "last_change_at": "2026-12-16T17:13:05Z",
+      "digest": "25ed6e10111e93aef1318b5d896e17ad862bdddc1ef2965df8809f9118540db9",
       "history": [
         {
           "date": "2026-11-06T09:39:55Z",
@@ -211,6 +211,10 @@
         {
           "date": "2026-12-16T02:18:36Z",
           "evenement": "page_modifiee"
+        },
+        {
+          "date": "2026-12-16T17:13:05Z",
+          "evenement": "page_modifiee"
         }
       ],
       "last_error": null,
@@ -225,8 +229,8 @@
       "source_ids": [
         "cnil"
       ],
-      "last_attempt_at": "2026-12-16T02:18:36Z",
-      "last_success_at": "2026-12-16T02:18:36Z",
+      "last_attempt_at": "2026-12-16T17:13:05Z",
+      "last_success_at": "2026-12-16T17:13:05Z",
       "baseline_at": "2026-11-06T09:39:55Z",
       "last_change_at": "2026-12-15T01:39:07Z",
       "digest": "fe979fd1d950da3a66c2cfd13df875da02993b05d4f197c284803fd79ede4258",
