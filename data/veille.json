@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-23T13:46:14Z",
+  "last_run_at": "2026-12-24T13:51:11Z",
   "sources": [
     {
       "id": "daj-fiches",
@@ -47,8 +47,8 @@
       "source_ids": [
         "ccp"
       ],
-      "last_attempt_at": "2026-12-23T13:46:14Z",
-      "last_success_at": "2026-12-23T13:46:14Z",
+      "last_attempt_at": "2026-12-24T13:51:11Z",
+      "last_success_at": "2026-12-24T13:51:11Z",
       "baseline_at": "2026-11-06T10:48:15Z",
       "last_change_at": "2026-12-08T18:22:36Z",
       "digest": "627c75109ed5233923e6a8a1f7dcff58cc5082bbaddaa5e5b5d59647a56578aa",
@@ -90,11 +90,11 @@
       "source_ids": [
         "dgcl"
       ],
-      "last_attempt_at": "2026-12-23T13:46:14Z",
-      "last_success_at": "2026-12-23T13:46:14Z",
+      "last_attempt_at": "2026-12-24T13:51:11Z",
+      "last_success_at": "2026-12-24T13:51:11Z",
       "baseline_at": "2026-11-06T09:39:55Z",
-      "last_change_at": "2026-12-21T15:16:24Z",
-      "digest": "8fee91c722314f45b09c4e10ccb35cb14d067e2da8f0a8507ad52bf59bbe398c",
+      "last_change_at": "2026-12-24T13:51:11Z",
+      "digest": "cd7614085b00e7eecf85aa578a0e516dff79fbf9883633e3ab3ed171d6c149d9",
       "history": [
         {
           "date": "2026-11-06T09:39:55Z",
@@ -223,10 +223,14 @@
         {
           "date": "2026-12-21T15:16:24Z",
           "evenement": "page_modifiee"
+        },
+        {
+          "date": "2026-12-24T13:51:11Z",
+          "evenement": "page_modifiee"
         }
       ],
       "last_error": null,
-      "status": "sans_nouveau_changement"
+      "status": "page_modifiee"
     },
     {
       "id": "cnil-collectivites",
@@ -237,8 +241,8 @@
       "source_ids": [
         "cnil"
       ],
-      "last_attempt_at": "2026-12-23T13:46:14Z",
-      "last_success_at": "2026-12-23T13:46:14Z",
+      "last_attempt_at": "2026-12-24T13:51:11Z",
+      "last_success_at": "2026-12-24T13:51:11Z",
       "baseline_at": "2026-11-06T09:39:55Z",
       "last_change_at": "2026-12-20T12:12:52Z",
       "digest": "fe979fd1d950da3a66c2cfd13df875da02993b05d4f197c284803fd79ede4258",
